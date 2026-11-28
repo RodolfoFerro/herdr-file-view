@@ -13,7 +13,7 @@ agent writes it.
 Every format also has a **Source** view with syntax colors. A file with a syntax error shows the error and
 its line number, and the tree keeps the last valid version.
 
-![file-view](preview.png)
+<p align="center"><img src="preview.png" alt="file-view showing a YAML file as a tree" width="640"></p>
 
 ## Install
 
