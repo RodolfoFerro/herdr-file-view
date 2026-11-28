@@ -1,0 +1,14 @@
+{
+  "name": "weather-api",
+  "version": "2.4.1",
+  "private": true,
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "fastify": "^5.0.0",
+    "undici": "^7.0.0"
+  },
+  "engines": { "node": ">=22" }
+}

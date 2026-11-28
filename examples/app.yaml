@@ -1,0 +1,29 @@
+# Example config: open it with Cmd/Ctrl-click, then edit and save to watch it reload.
+name: weather-api
+version: 2.4.1
+debug: false
+
+# Where it listens
+server:
+  host: 0.0.0.0
+  port: 8080 # change me and save
+  timeout_s: 30
+
+defaults: &defaults
+  retries: 3
+  backoff: exponential
+
+services:
+  - name: forecast
+    url: https://api.example.com/v1/forecast
+    <<: *defaults
+  - name: alerts
+    url: https://api.example.com/v1/alerts
+    retries: 5
+  - name: history
+    enabled: null
+
+description: |
+  Serves forecasts and alerts.
+  Caches responses for five minutes.
+tags: [weather, api, demo]

@@ -1,0 +1,7 @@
+{
+  "place": "none",
+  "link_handlers": [{ "kind": "file", "pattern": "(?i)\\.(md|markdown|mdx|ya?ml|json|jsonc|geojson)$" }],
+  "palette": [
+    { "title": "Open file viewer…", "command": "tab.new", "args": { "name": "Viewer", "mod": "file-view", "props": {} }, "words": "markdown md yaml yml json viewer preview tree visor abrir" }
+  ]
+}
