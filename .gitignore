@@ -1,0 +1,4 @@
+# Written by Herdr into mod folders
+jsconfig.json
+*.d.ts
+.DS_Store

@@ -1,0 +1,7 @@
+{
+  "place": "none",
+  "link_handlers": [{ "kind": "file", "pattern": "(?i)\\.(md|markdown|mdx)$" }],
+  "palette": [
+    { "title": "Open Markdown…", "command": "tab.new", "args": { "name": "Markdown", "mod": "md-view", "props": {} }, "words": "markdown md viewer preview render" }
+  ]
+}
