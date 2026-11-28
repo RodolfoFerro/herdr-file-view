@@ -18,7 +18,7 @@ its line number, and the tree keeps the last valid version.
 ## Install
 
 ```sh
-git clone https://github.com/<you>/herdr-file-view
+git clone https://github.com/RodolfoFerro/herdr-file-view
 ./herdr-file-view/install.sh
 ```
 
